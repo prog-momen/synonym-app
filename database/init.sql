@@ -13,3 +13,4 @@ INSERT INTO words (word, synonym) VALUES
 ('begin', 'start'),
 ('easy', 'simple'),
 ('hot', 'warm');
+-- test 1797013742
